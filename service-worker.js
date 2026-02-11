@@ -1,13 +1,13 @@
 const CACHE_NAME = 'winder-v1';
 const ASSETS = [
-    '/',
-    '/index.html',
-    '/css/style.css',
-    '/js/storage.js',
-    '/js/tags.js',
-    '/js/search.js',
-    '/js/app.js',
-    '/manifest.json'
+    './',
+    './index.html',
+    './css/style.css',
+    './js/storage.js',
+    './js/tags.js',
+    './js/search.js',
+    './js/app.js',
+    './manifest.json'
 ];
 
 // インストール時にキャッシュ
